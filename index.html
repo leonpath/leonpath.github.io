@@ -1,0 +1,1417 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>插入娇嫩视频在线观看_高清在线播放平台_影视内容分类导航</title>
+<meta name="description" content="插入娇嫩视频在线观看提供高清影视在线播放与内容分类导航，涵盖剧情片、纪录片、动画短片、创作者专栏等具体条目，适合影视爱好者按类型、热度和更新节奏挑选内容。">
+<meta name="keywords" content="高清在线播放,影视内容分类,剧情片推荐,纪录片专栏,创作者频道">
+<style>
+:root{
+  --bg:#0d0f14;
+  --bg-soft:#141821;
+  --panel:#1a1f2b;
+  --panel-2:#202634;
+  --line:#2b3242;
+  --line-soft:#232937;
+  --text:#e8ebf2;
+  --text-2:#aeb6c6;
+  --text-3:#7d8698;
+  --brand:#ff5a7a;
+  --brand-2:#ff8a5c;
+  --accent:#4fd1c5;
+  --accent-2:#7aa2ff;
+  --gold:#ffc857;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --maxw:1300px;
+  --sticky-h:96px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font-family:var(--font);font-size:15px;line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:700}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+::selection{background:rgba(255,90,122,.35)}
+
+/* ============ 吸顶公告条 + 页头 ============ */
+.sticky-wrap{
+  position:sticky;top:0;z-index:60;
+  backdrop-filter:blur(14px);
+  background:rgba(13,15,20,.92);
+  border-bottom:1px solid var(--line);
+}
+.notice-bar{
+  display:flex;align-items:center;gap:14px;
+  padding:8px 20px;
+  background:linear-gradient(90deg,#2a1620,#1a1f2b 45%,#141a26);
+  border-bottom:1px solid var(--line-soft);
+  font-size:12.5px;color:var(--text-2);
+  overflow:hidden;
+}
+.notice-bar .tag{
+  flex:none;display:inline-flex;align-items:center;gap:6px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-weight:700;font-size:11.5px;
+  padding:2px 9px;border-radius:999px;letter-spacing:.5px;
+}
+.notice-bar .roll{
+  display:flex;gap:26px;white-space:nowrap;
+  animation:roll 34s linear infinite;
+}
+.notice-bar .roll span{color:var(--text-2)}
+.notice-bar .roll b{color:var(--text);font-weight:600}
+@keyframes roll{
+  from{transform:translateX(0)}
+  to{transform:translateX(-50%)}
+}
+@media (prefers-reduced-motion:reduce){
+  .notice-bar .roll{animation:none}
+  html{scroll-behavior:auto}
+}
+
+.site-header{
+  display:flex;align-items:center;gap:20px;
+  padding:12px 20px;max-width:var(--maxw);margin:0 auto;
+}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand-mark{
+  width:40px;height:40px;flex:none;
+  border-radius:12px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;
+  box-shadow:0 6px 18px rgba(255,90,122,.35);
+}
+.brand-name{font-size:17px;font-weight:800;letter-spacing:.3px;white-space:nowrap}
+.brand-name small{display:block;font-size:10.5px;font-weight:500;color:var(--text-3);letter-spacing:1.6px}
+.main-nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:8px}
+.main-nav a{
+  font-size:13.5px;color:var(--text-2);padding:6px 11px;border-radius:8px;
+  transition:.18s;
+}
+.main-nav a:hover,.main-nav a.active{color:var(--text);background:var(--panel-2)}
+.header-tools{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search-box{
+  display:flex;align-items:center;gap:7px;
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:10px;padding:6px 11px;transition:.18s;
+}
+.search-box:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px rgba(79,209,197,.15)}
+.search-box input{
+  background:transparent;border:0;outline:0;color:var(--text);
+  font-size:13px;width:150px;font-family:inherit;
+}
+.search-box input::placeholder{color:var(--text-3)}
+.btn-ghost{
+  font-size:13px;color:var(--text-2);border:1px solid var(--line);
+  background:var(--panel);border-radius:10px;padding:7px 14px;transition:.18s;
+}
+.btn-ghost:hover{color:var(--text);border-color:var(--accent)}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:1px solid var(--line);
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(255,90,122,.20),transparent 62%),
+    radial-gradient(760px 380px at 88% 8%,rgba(122,162,255,.16),transparent 60%),
+    linear-gradient(180deg,#121620,#0d0f14);
+}
+.hero-inner{
+  max-width:var(--maxw);margin:0 auto;padding:52px 20px 56px;
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;
+}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;letter-spacing:2px;color:var(--brand);
+  border:1px solid rgba(255,90,122,.35);background:rgba(255,90,122,.08);
+  padding:5px 13px;border-radius:999px;margin-bottom:20px;
+}
+.hero h1{
+  font-size:clamp(28px,4.2vw,46px);
+  letter-spacing:-.5px;line-height:1.18;
+  background:linear-gradient(100deg,#fff 20%,#ffc6d3 62%,#ffb094);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-desc{
+  margin-top:20px;color:var(--text-2);font-size:15px;max-width:560px;
+}
+.hero-meta{
+  display:flex;gap:26px;flex-wrap:wrap;margin-top:26px;
+}
+.hero-meta div b{display:block;font-size:22px;color:var(--text);font-weight:800}
+.hero-meta div span{font-size:12px;color:var(--text-3);letter-spacing:.5px}
+.hero-actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.btn-primary{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-weight:700;font-size:14px;
+  padding:12px 26px;border-radius:11px;border:0;
+  box-shadow:0 10px 26px rgba(255,90,122,.32);
+  transition:.2s;
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(255,90,122,.42)}
+.btn-line{
+  background:transparent;color:var(--text);font-size:14px;font-weight:600;
+  padding:12px 24px;border-radius:11px;border:1px solid var(--line);transition:.2s;
+}
+.btn-line:hover{border-color:var(--accent);color:var(--accent)}
+
+/* 首屏视觉：原创 SVG 播放器构图 */
+.hero-visual{position:relative}
+.hero-frame{
+  position:relative;border-radius:20px;overflow:hidden;
+  border:1px solid var(--line);background:var(--panel);
+  box-shadow:var(--shadow);
+}
+.hero-frame svg{display:block;width:100%;height:auto}
+.hero-badge{
+  position:absolute;left:16px;bottom:16px;right:16px;
+  display:flex;align-items:center;gap:10px;
+  background:rgba(13,15,20,.78);backdrop-filter:blur(8px);
+  border:1px solid var(--line);border-radius:12px;padding:10px 14px;
+  font-size:12.5px;color:var(--text-2);
+}
+.hero-badge .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none;box-shadow:0 0 0 4px rgba(79,209,197,.18)}
+.hero-badge b{color:var(--text);font-weight:700}
+
+/* ============ 通用容器与板块标题 ============ */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.section{padding:46px 0;border-bottom:1px solid var(--line-soft);scroll-margin-top:var(--sticky-h)}
+.section:last-of-type{border-bottom:0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:24px;flex-wrap:wrap}
+.sec-head h2{font-size:22px;letter-spacing:-.2px;display:flex;align-items:center;gap:11px}
+.sec-head h2::before{
+  content:"";width:5px;height:20px;border-radius:3px;
+  background:linear-gradient(180deg,var(--brand),var(--brand-2));
+}
+.sec-head p{font-size:13px;color:var(--text-3);margin-top:4px}
+.sec-link{font-size:13px;color:var(--accent);font-weight:600;white-space:nowrap}
+.sec-link:hover{text-decoration:underline}
+
+/* ============ 主布局：左侧单栏 ============ */
+.layout{
+  max-width:var(--maxw);margin:0 auto;padding:0 20px;
+  display:grid;grid-template-columns:212px minmax(0,1fr);gap:40px;
+  align-items:start;
+}
+.channel-rail{
+  position:sticky;top:calc(var(--sticky-h) + 18px);
+  padding:18px 0 30px;
+}
+.channel-rail h3{
+  font-size:11.5px;letter-spacing:2px;color:var(--text-3);font-weight:600;
+  margin-bottom:12px;padding-left:12px;
+}
+.channel-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:9px 12px;border-radius:9px;font-size:13.5px;color:var(--text-2);
+  border-left:2px solid transparent;transition:.16s;
+}
+.channel-list a:hover{background:var(--panel);color:var(--text);border-left-color:var(--brand)}
+.channel-list a span{font-size:11px;color:var(--text-3);font-variant-numeric:tabular-nums}
+.channel-note{
+  margin-top:22px;padding:14px;border-radius:var(--radius-sm);
+  background:var(--panel);border:1px solid var(--line-soft);
+  font-size:12px;color:var(--text-3);line-height:1.7;
+}
+.channel-note b{color:var(--accent);display:block;margin-bottom:4px;font-size:12.5px}
+
+/* ============ 板块 1：领域概览 ============ */
+.overview{
+  display:grid;grid-template-columns:minmax(0,1fr) 224px;gap:28px;
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);padding:26px 28px;
+}
+.overview h3{font-size:16px;margin-bottom:12px;color:var(--text)}
+.overview p{color:var(--text-2);font-size:14.2px;margin-bottom:12px}
+.overview p:last-child{margin-bottom:0}
+.overview b{color:var(--text);font-weight:700}
+.overview-side{
+  border-left:1px solid var(--line);padding-left:24px;
+  display:flex;flex-direction:column;gap:14px;justify-content:center;
+}
+.ov-stat b{display:block;font-size:24px;font-weight:800;color:var(--brand);line-height:1.2}
+.ov-stat span{font-size:12px;color:var(--text-3)}
+
+/* ============ 板块 2：精选卡片 ============ */
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:20px;
+}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.22s;
+}
+.card:hover{transform:translateY(-4px);border-color:rgba(255,90,122,.45);box-shadow:var(--shadow)}
+.card-thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--panel-2)}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:.35s}
+.card:hover .card-thumb img{transform:scale(1.05)}
+.card-type{
+  position:absolute;top:10px;left:10px;
+  background:rgba(13,15,20,.82);backdrop-filter:blur(6px);
+  border:1px solid var(--line);color:var(--accent);
+  font-size:11px;font-weight:700;padding:3px 9px;border-radius:6px;letter-spacing:.5px;
+}
+.card-score{
+  position:absolute;top:10px;right:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-size:11.5px;font-weight:800;padding:3px 8px;border-radius:6px;
+}
+.card-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:9px;flex:1}
+.card-body h3{font-size:15px;line-height:1.4}
+.card-body p{font-size:12.8px;color:var(--text-2);line-height:1.68;flex:1}
+.card-tags{display:flex;gap:6px;flex-wrap:wrap}
+.card-tags span{
+  font-size:11px;color:var(--text-3);background:var(--panel-2);
+  border:1px solid var(--line-soft);padding:2px 8px;border-radius:999px;
+}
+.card-foot{
+  display:flex;justify-content:space-between;align-items:center;
+  font-size:11.5px;color:var(--text-3);border-top:1px solid var(--line-soft);
+  padding-top:9px;margin-top:2px;
+}
+.card-foot .hot{color:var(--gold);font-weight:700}
+
+/* ============ 板块 3：最新更新 列表 ============ */
+.update-list{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;
+}
+.update-item{
+  display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:16px;align-items:center;
+  padding:14px 20px;border-bottom:1px solid var(--line-soft);transition:.16s;
+}
+.update-item:last-child{border-bottom:0}
+.update-item:hover{background:var(--panel-2)}
+.up-time{
+  font-size:12px;color:var(--text-3);font-variant-numeric:tabular-nums;
+  border-left:2px solid var(--brand);padding-left:10px;
+}
+.up-main b{font-size:14px;font-weight:700;display:block;margin-bottom:2px}
+.up-main span{font-size:12.5px;color:var(--text-2)}
+.up-badge{
+  font-size:11px;padding:3px 9px;border-radius:999px;
+  background:rgba(79,209,197,.12);color:var(--accent);
+  border:1px solid rgba(79,209,197,.3);white-space:nowrap;
+}
+.up-badge.hot{background:rgba(255,200,87,.12);color:var(--gold);border-color:rgba(255,200,87,.3)}
+.up-badge.new{background:rgba(255,90,122,.12);color:var(--brand);border-color:rgba(255,90,122,.3)}
+
+/* ============ 板块 4：分类入口 ============ */
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:13px}
+.cat-card{
+  display:flex;flex-direction:column;gap:5px;
+  padding:16px 18px;border-radius:var(--radius-sm);
+  background:var(--panel);border:1px solid var(--line);
+  transition:.18s;position:relative;overflow:hidden;
+}
+.cat-card::after{
+  content:"";position:absolute;inset:0 auto 0 0;width:3px;
+  background:linear-gradient(180deg,var(--brand),var(--brand-2));
+  opacity:0;transition:.18s;
+}
+.cat-card:hover{border-color:rgba(255,90,122,.4);transform:translateX(3px)}
+.cat-card:hover::after{opacity:1}
+.cat-card b{font-size:14.5px}
+.cat-card span{font-size:12px;color:var(--text-3)}
+.cat-card em{font-size:11px;color:var(--accent);font-style:normal;font-weight:600}
+
+/* ============ 板块 5：深度解析 ============ */
+.article{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:32px 36px;
+}
+.article h3{
+  font-size:16.5px;margin:26px 0 11px;color:var(--text);
+  display:flex;align-items:center;gap:9px;
+}
+.article h3:first-child{margin-top:0}
+.article h3::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--brand);flex:none}
+.article p{color:var(--text-2);font-size:14.2px;margin-bottom:12px}
+.article ul{margin:10px 0 16px;display:flex;flex-direction:column;gap:8px}
+.article li{
+  color:var(--text-2);font-size:13.8px;padding-left:20px;position:relative;
+}
+.article li::before{
+  content:"";position:absolute;left:4px;top:11px;width:6px;height:6px;
+  border-radius:2px;background:var(--accent-2);
+}
+.article li b{color:var(--text)}
+.article strong{color:var(--accent)}
+
+/* 对照面板 */
+.compare{
+  display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0 6px;
+}
+.compare-col{
+  background:var(--bg-soft);border:1px solid var(--line-soft);
+  border-radius:var(--radius-sm);padding:16px 18px;
+}
+.compare-col h4{font-size:13.5px;margin-bottom:9px;color:var(--brand)}
+.compare-col.b h4{color:var(--accent-2)}
+.compare-col p{font-size:12.8px;margin:0;color:var(--text-2)}
+
+/* ============ 板块 6：体验指南（编号步骤） ============ */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;counter-reset:step}
+.step{
+  counter-increment:step;position:relative;
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-sm);padding:22px 20px 18px;
+}
+.step::before{
+  content:counter(step,decimal-leading-zero);
+  font-size:26px;font-weight:800;color:rgba(255,90,122,.28);
+  display:block;margin-bottom:8px;letter-spacing:-1px;
+}
+.step h4{font-size:14px;margin-bottom:7px}
+.step p{font-size:12.8px;color:var(--text-2)}
+
+/* ============ 板块 7：FAQ ============ */
+.faq{display:flex;flex-direction:column;gap:11px}
+.faq details{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-sm);overflow:hidden;
+}
+.faq details[open]{border-color:rgba(255,90,122,.4)}
+.faq summary{
+  cursor:pointer;padding:15px 20px;font-size:14px;font-weight:600;
+  display:flex;align-items:center;gap:11px;list-style:none;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{
+  content:"Q";flex:none;width:22px;height:22px;border-radius:6px;
+  background:rgba(255,90,122,.14);color:var(--brand);
+  font-size:12px;font-weight:800;display:grid;place-items:center;
+}
+.faq summary::after{
+  content:"+";margin-left:auto;color:var(--text-3);font-size:17px;font-weight:400;transition:.2s;
+}
+.faq details[open] summary::after{transform:rotate(45deg);color:var(--brand)}
+.faq-body{padding:0 20px 17px 53px;font-size:13.5px;color:var(--text-2)}
+
+/* ============ 板块 8：评论 ============ */
+.comment-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:14px}
+.comment{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-sm);padding:15px 17px;
+}
+.c-head{display:flex;align-items:center;gap:9px;margin-bottom:8px}
+.c-avatar{
+  width:28px;height:28px;border-radius:50%;flex:none;
+  display:grid;place-items:center;font-size:12px;font-weight:800;color:#0d0f14;
+}
+.c-name{font-size:13px;font-weight:700}
+.c-time{font-size:11px;color:var(--text-3);margin-left:auto}
+.comment p{font-size:12.8px;color:var(--text-2);line-height:1.7}
+.comment .c-ref{color:var(--accent);font-size:12.5px}
+
+/* ============ 板块 9：资讯 ============ */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.news{
+  display:grid;grid-template-columns:112px 1fr;gap:14px;
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-sm);padding:12px;transition:.18s;
+}
+.news:hover{border-color:rgba(122,162,255,.45)}
+.news img{width:112px;height:84px;object-fit:cover;border-radius:8px}
+.news-body{display:flex;flex-direction:column;gap:4px;min-width:0}
+.news-body h4{font-size:13.5px;line-height:1.45}
+.news-body time{font-size:11px;color:var(--text-3)}
+.news-body p{font-size:12px;color:var(--text-3);line-height:1.6;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+
+/* ============ 板块 10：相关推荐 标签 ============ */
+.tag-index{display:flex;flex-wrap:wrap;gap:10px}
+.tag-index a{
+  font-size:13px;padding:8px 16px;border-radius:999px;
+  background:var(--panel);border:1px solid var(--line);
+  color:var(--text-2);transition:.18s;
+}
+.tag-index a:hover{border-color:var(--brand);color:var(--brand);background:rgba(255,90,122,.08)}
+.tag-index a b{color:var(--text);font-weight:700}
+.tag-index a:hover b{color:var(--brand)}
+
+/* ============ 板块 11：榜单 ============ */
+.rank-board{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:8px 0;overflow:hidden;
+}
+.rank-row{
+  display:grid;grid-template-columns:38px minmax(0,1fr) 116px 74px;
+  gap:14px;align-items:center;padding:11px 20px;transition:.16s;
+}
+.rank-row:hover{background:var(--panel-2)}
+.rank-no{
+  font-size:14px;font-weight:800;color:var(--text-3);font-variant-numeric:tabular-nums;
+}
+.rank-row:nth-child(1) .rank-no{color:var(--gold)}
+.rank-row:nth-child(2) .rank-no{color:#c9d1e0}
+.rank-row:nth-child(3) .rank-no{color:var(--brand-2)}
+.rank-title{font-size:13.8px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rank-title small{color:var(--text-3);font-weight:400;font-size:11.5px;margin-left:7px}
+.rank-bar{height:5px;border-radius:3px;background:var(--panel-2);overflow:hidden}
+.rank-bar i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,var(--brand),var(--brand-2))}
+.rank-val{font-size:12px;color:var(--text-3);text-align:right;font-variant-numeric:tabular-nums}
+
+/* ============ 无结果提示 ============ */
+.no-result{
+  display:none;padding:30px;text-align:center;color:var(--text-3);font-size:13.5px;
+  background:var(--panel);border:1px dashed var(--line);border-radius:var(--radius);
+}
+.no-result.show{display:block}
+
+/* ============ 页尾 ============ */
+.site-footer{
+  border-top:1px solid var(--line);background:var(--bg-soft);
+  margin-top:20px;
+}
+.footer-inner{
+  max-width:var(--maxw);margin:0 auto;padding:46px 20px 26px;
+  display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:34px;
+}
+.footer-brand p{font-size:13px;color:var(--text-3);margin-top:12px;max-width:300px;line-height:1.8}
+.footer-col h4{font-size:12px;letter-spacing:1.6px;color:var(--text-3);margin-bottom:13px;font-weight:600}
+.footer-col a{display:block;font-size:13px;color:var(--text-2);padding:4px 0;transition:.16s}
+.footer-col a:hover{color:var(--brand)}
+.footer-bottom{
+  max-width:var(--maxw);margin:0 auto;padding:18px 20px 30px;
+  border-top:1px solid var(--line-soft);
+  font-size:12px;color:var(--text-3);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+}
+.footer-bottom span{line-height:1.8}
+
+/* ============ 响应式 ============ */
+@media (max-width:1024px){
+  .layout{grid-template-columns:1fr;gap:0}
+  .channel-rail{
+    position:static;padding:0;margin-bottom:6px;
+  }
+  .channel-rail h3{padding-left:0}
+  .channel-list{
+    display:flex;gap:8px;overflow-x:auto;padding-bottom:10px;
+    scrollbar-width:thin;
+  }
+  .channel-list a{
+    flex:none;border-left:0;border:1px solid var(--line);
+    border-radius:999px;padding:7px 15px;font-size:13px;
+  }
+  .channel-list a span{display:none}
+  .channel-note{display:none}
+  .hero-inner{grid-template-columns:1fr;gap:34px;padding:40px 20px 44px}
+  .hero-visual{max-width:520px}
+  .overview{grid-template-columns:1fr}
+  .overview-side{
+    border-left:0;border-top:1px solid var(--line);padding-left:0;padding-top:18px;
+    flex-direction:row;justify-content:space-around;
+  }
+  .footer-inner{grid-template-columns:1fr 1fr}
+  .footer-brand{grid-column:1/-1}
+}
+@media (max-width:740px){
+  :root{--sticky-h:132px}
+  .site-header{padding:10px 16px;flex-wrap:wrap;gap:10px}
+  .main-nav{
+    order:3;width:100%;margin-left:0;overflow-x:auto;flex-wrap:nowrap;
+    padding-bottom:4px;scrollbar-width:none;
+  }
+  .main-nav::-webkit-scrollbar{display:none}
+  .main-nav a{flex:none}
+  .header-tools{margin-left:auto}
+  .search-box input{width:96px}
+  .btn-ghost{display:none}
+  .notice-bar{padding:7px 16px;font-size:12px}
+  .hero h1{font-size:26px}
+  .hero-desc{font-size:14px}
+  .hero-meta{gap:18px}
+  .hero-meta div b{font-size:19px}
+  .section{padding:34px 0}
+  .sec-head h2{font-size:19px}
+  .card-grid{grid-template-columns:1fr}
+  .update-item{grid-template-columns:78px minmax(0,1fr);gap:12px;padding:12px 16px}
+  .up-badge{grid-column:2;justify-self:start;margin-top:2px}
+  .cat-grid{grid-template-columns:1fr 1fr}
+  .article{padding:22px 20px}
+  .compare{grid-template-columns:1fr}
+  .news{grid-template-columns:1fr}
+  .news img{width:100%;height:130px}
+  .rank-row{grid-template-columns:30px minmax(0,1fr) 60px;gap:10px}
+  .rank-bar{display:none}
+  .footer-inner{grid-template-columns:1fr 1fr;gap:24px;padding:34px 20px 20px}
+  .comment-grid{grid-template-columns:1fr}
+  .overview{padding:20px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ===== 吸顶：公告条 + 页头 ===== -->
+<div class="sticky-wrap">
+  <div class="notice-bar" aria-label="站内更新公告">
+    <span class="tag">更新</span>
+    <div class="roll">
+      <span><b>本周新增 26 部</b>高清片源，剧情片专区补全 1980 年代修复版</span>
+      <span><b>《雾港夜航》</b>第 8 集已上线，悬疑分类热度升至第 2</span>
+      <span><b>纪录片专栏</b>新增《山海食记》第三季 6 集</span>
+      <span><b>创作者频道</b>开放「短片实验场」投稿，本期主题：城市夜行</span>
+      <span><b>本周新增 26 部</b>高清片源，剧情片专区补全 1980 年代修复版</span>
+      <span><b>《雾港夜航》</b>第 8 集已上线，悬疑分类热度升至第 2</span>
+      <span><b>纪录片专栏</b>新增《山海食记》第三季 6 集</span>
+      <span><b>创作者频道</b>开放「短片实验场」投稿，本期主题：城市夜行</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="插入娇嫩视频在线观看 首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+          <rect x="2.5" y="4.5" width="19" height="15" rx="3.2" stroke="#fff" stroke-width="1.8"/>
+          <path d="M10 9.4l5.2 2.9-5.2 2.9V9.4z" fill="#fff"/>
+          <circle cx="6.4" cy="8.2" r="1.05" fill="#fff" opacity=".85"/>
+        </svg>
+      </span>
+      <span class="brand-name">插入娇嫩视频在线观看<small>VIEW · 高清影视内容导航</small></span>
+    </a>
+    <nav class="main-nav" aria-label="主题导航">
+      <a href="#overview" class="active">内容概览</a>
+      <a href="#featured">精选片单</a>
+      <a href="#updates">最新更新</a>
+      <a href="#categories">分类入口</a>
+      <a href="#insight">深度解析</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#rank">热度榜</a>
+    </nav>
+    <div class="header-tools">
+      <div class="search-box">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="11" cy="11" r="6.5" stroke="#7d8698" stroke-width="1.8"/>
+          <path d="M16 16l4 4" stroke="#7d8698" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <input type="search" id="siteSearch" placeholder="搜索片名 / 类型" aria-label="站内内容搜索">
+      </div>
+      <button class="btn-ghost" type="button" id="loginBtn">登录</button>
+    </div>
+  </header>
+</div>
+
+<!-- ===== 首屏 ===== -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <span class="hero-kicker">HIGH-DEFINITION · 在线播放</span>
+      <h1>插入娇嫩视频在线观看</h1>
+      <p class="hero-desc">聚合高清剧情片、纪录片、动画短片与创作者专栏的在线播放入口。按类型、热度、更新节奏筛选，先看简介与看点判断是否值得投入时间，再进入正片。</p>
+      <div class="hero-meta">
+        <div><b>1,860+</b><span>在架片源</span></div>
+        <div><b>26</b><span>本周新增</span></div>
+        <div><b>11</b><span>内容分类</span></div>
+        <div><b>4K</b><span>最高画质</span></div>
+      </div>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#featured">浏览精选片单</a>
+        <a class="btn-line" href="#updates">查看最新更新</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-frame">
+        <svg viewBox="0 0 560 400" role="img" aria-label="高清播放界面示意图，包含进度条与片源缩略图">
+          <defs>
+            <linearGradient id="hg1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#2a1a28"/>
+              <stop offset=".55" stop-color="#1a1f2b"/>
+              <stop offset="1" stop-color="#141a26"/>
+            </linearGradient>
+            <linearGradient id="hg2" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#ff5a7a"/>
+              <stop offset="1" stop-color="#ff8a5c"/>
+            </linearGradient>
+            <linearGradient id="hg3" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#4fd1c5" stop-opacity=".55"/>
+              <stop offset="1" stop-color="#7aa2ff" stop-opacity=".18"/>
+            </linearGradient>
+          </defs>
+          <rect width="560" height="400" fill="url(#hg1)"/>
+          <circle cx="452" cy="66" r="86" fill="url(#hg3)" opacity=".5"/>
+          <circle cx="86" cy="332" r="70" fill="#ff5a7a" opacity=".10"/>
+          <rect x="42" y="46" width="330" height="196" rx="12" fill="#0f131c" stroke="#2b3242"/>
+          <rect x="56" y="60" width="302" height="150" rx="7" fill="#1a1f2b"/>
+          <path d="M182 118l52 26-52 26z" fill="url(#hg2)"/>
+          <circle cx="207" cy="145" r="46" fill="none" stroke="#ff5a7a" stroke-opacity=".35" stroke-width="1.4"/>
+          <rect x="56" y="222" width="302" height="5" rx="2.5" fill="#2b3242"/>
+          <rect x="56" y="222" width="178" height="5" rx="2.5" fill="url(#hg2)"/>
+          <circle cx="234" cy="224.5" r="5.5" fill="#fff"/>
+          <rect x="56" y="238" width="58" height="4" rx="2" fill="#2b3242"/>
+          <rect x="122" y="238" width="34" height="4" rx="2" fill="#2b3242"/>
+          <rect x="392" y="46" width="126" height="58" rx="9" fill="#1a1f2b" stroke="#2b3242"/>
+          <rect x="392" y="114" width="126" height="58" rx="9" fill="#1a1f2b" stroke="#2b3242"/>
+          <rect x="392" y="182" width="126" height="58" rx="9" fill="#1a1f2b" stroke="#2b3242"/>
+          <rect x="403" y="58" width="42" height="7" rx="3.5" fill="#4fd1c5" opacity=".8"/>
+          <rect x="403" y="72" width="76" height="5" rx="2.5" fill="#3a4356"/>
+          <rect x="403" y="126" width="42" height="7" rx="3.5" fill="#ff5a7a" opacity=".8"/>
+          <rect x="403" y="140" width="66" height="5" rx="2.5" fill="#3a4356"/>
+          <rect x="403" y="194" width="42" height="7" rx="3.5" fill="#ffc857" opacity=".8"/>
+          <rect x="403" y="208" width="82" height="5" rx="2.5" fill="#3a4356"/>
+          <rect x="42" y="262" width="476" height="96" rx="11" fill="#1a1f2b" stroke="#2b3242"/>
+          <rect x="58" y="278" width="76" height="64" rx="6" fill="#252c3b"/>
+          <rect x="146" y="278" width="76" height="64" rx="6" fill="#252c3b"/>
+          <rect x="234" y="278" width="76" height="64" rx="6" fill="#252c3b"/>
+          <rect x="322" y="278" width="76" height="64" rx="6" fill="#252c3b"/>
+          <rect x="410" y="278" width="76" height="64" rx="6" fill="#252c3b"/>
+          <rect x="66" y="288" width="26" height="5" rx="2.5" fill="#ff5a7a" opacity=".7"/>
+          <rect x="154" y="288" width="26" height="5" rx="2.5" fill="#4fd1c5" opacity=".7"/>
+          <rect x="242" y="288" width="26" height="5" rx="2.5" fill="#7aa2ff" opacity=".7"/>
+          <rect x="330" y="288" width="26" height="5" rx="2.5" fill="#ffc857" opacity=".7"/>
+          <rect x="418" y="288" width="26" height="5" rx="2.5" fill="#ff8a5c" opacity=".7"/>
+        </svg>
+        <div class="hero-badge">
+          <span class="dot" aria-hidden="true"></span>
+          正在播放：<b>《雾港夜航》第 8 集</b> · 1080P
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 主内容：左侧频道栏 + 右侧内容 ===== -->
+<div class="layout">
+
+  <!-- 左栏：频道索引 -->
+  <aside class="channel-rail" aria-label="频道索引">
+    <h3>频道索引</h3>
+    <nav class="channel-list">
+      <a href="#featured">剧情片<span>428</span></a>
+      <a href="#featured">悬疑犯罪<span>216</span></a>
+      <a href="#featured">科幻奇幻<span>184</span></a>
+      <a href="#featured">纪录片<span>152</span></a>
+      <a href="#featured">动画短片<span>241</span></a>
+      <a href="#featured">爱情治愈<span>196</span></a>
+      <a href="#featured">动作冒险<span>163</span></a>
+      <a href="#featured">创作者专栏<span>87</span></a>
+      <a href="#categories">经典修复<span>64</span></a>
+      <a href="#categories">实验影像<span>39</span></a>
+    </nav>
+    <div class="channel-note">
+      <b>画质说明</b>
+      标注 4K 的条目页内提供超清源，其余为 1080P 及以上，加载时会依据网络自动匹配码率。
+    </div>
+  </aside>
+
+  <!-- 右侧主内容 -->
+  <main>
+
+    <!-- 板块 1：领域概览 -->
+    <section class="section" id="overview">
+      <div class="sec-head">
+        <div>
+          <h2>高清影视内容概览</h2>
+          <p>先了解内容结构，再决定从哪一类入手</p>
+        </div>
+      </div>
+      <div class="overview">
+        <div>
+          <h3>这一内容集合包含哪些方向</h3>
+          <p>插入娇嫩视频在线观看聚焦的是<strong>可在线播放的高清影视内容</strong>，按叙事形态大致分为四条主线：其一是以完整故事推进的<b>剧情长片</b>，涵盖悬疑犯罪、爱情治愈、动作冒险等子类；其二是以真实记录为核心的<b>纪录片</b>，包括自然、人文、美食与城市观察；其三是以短时长、强形式感为特征的<b>动画短片与实验影像</b>；其四是近两年增长明显的<b>创作者专栏</b>，由独立作者上传系列化作品。</p>
+          <p>当前值得关注的具体内容集中在三处：修复版老片重新上线，1980 年代港产悬疑与日本都市剧情片补全了高清源；纪录片《山海食记》第三季以六集篇幅记录东南沿海渔村饮食变迁；创作者频道「短片实验场」本期以城市夜行为主题，已收录 14 部投稿。这些条目构成了近期更新的主体。</p>
+          <p>对普通观众而言，判断一个条目是否值得打开，通常看三个信号：<b>简介是否给出具体冲突或观察对象</b>、<b>时长与集数是否匹配自己的可用时间</b>、<b>同类观众的评价集中在哪一方面</b>。这三点比单纯的评分数字更能反映实际观看体验。</p>
+        </div>
+        <div class="overview-side">
+          <div class="ov-stat"><b>11</b><span>内容分类</span></div>
+          <div class="ov-stat"><b>26</b><span>本周新增条目</span></div>
+          <div class="ov-stat"><b>4K</b><span>最高可用画质</span></div>
+          <div class="ov-stat"><b>1980s</b><span>修复片源起始年代</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 板块 2：精选内容推荐 -->
+    <section class="section" id="featured">
+      <div class="sec-head">
+        <div>
+          <h2>精选片单</h2>
+          <p>按类型与口碑挑选的 9 部可播放条目</p>
+        </div>
+        <a class="sec-link" href="#categories">按分类浏览 →</a>
+      </div>
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-name="雾港夜航 悬疑 犯罪 剧集">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/wugang-yehang31/400/300" width="400" height="300" loading="lazy" alt="《雾港夜航》悬疑剧集港口夜景剧照">
+            <span class="card-type">悬疑犯罪</span>
+            <span class="card-score">9.1</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港夜航</h3>
+            <p>以北方港口连环失踪案为线索的 12 集剧集，第 8 集揭示旧船厂账本与走私网络的关联。节奏偏慢热，适合喜欢线索堆叠的观众。</p>
+            <div class="card-tags"><span>剧集</span><span>连环案</span><span>港口</span></div>
+            <div class="card-foot"><span>更新至第 8 集</span><span class="hot">热度 9.4 万</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-name="山海食记 第三季 纪录片 美食 人文">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/shanhai-shiji22/400/300" width="400" height="300" loading="lazy" alt="《山海食记》第三季渔村饮食纪录片剧照">
+            <span class="card-type">纪录片</span>
+            <span class="card-score">9.3</span>
+          </div>
+          <div class="card-body">
+            <h3>山海食记 第三季</h3>
+            <p>六集篇幅记录东南沿海渔村的饮食变迁，从腌制技法到渔船归港的作息，镜头克制，解说词少，适合慢节奏观看。</p>
+            <div class="card-tags"><span>美食</span><span>人文</span><span>渔村</span></div>
+            <div class="card-foot"><span>全 6 集已上线</span><span class="hot">热度 7.8 万</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-name="第七封信 爱情 治愈 剧情片">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/diqifeng-xin14/400/300" width="400" height="300" loading="lazy" alt="《第七封信》爱情剧情片书信特写剧照">
+            <span class="card-type">爱情治愈</span>
+            <span class="card-score">8.6</span>
+          </div>
+          <div class="card-body">
+            <h3>第七封信</h3>
+            <p>两代人通过七封未寄出的信建立联系，叙事在 1990 年代与当下之间往返。适合喜欢生活流、对话密集的观众。</p>
+            <div class="card-tags"><span>剧情片</span><span>书信</span><span>双时空</span></div>
+            <div class="card-foot"><span>1080P 正片</span><span class="hot">热度 6.2 万</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-name="轨道之外 科幻 硬核 剧集">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/guidao-zhiwai08/400/300" width="400" height="300" loading="lazy" alt="《轨道之外》科幻剧集空间站舱内剧照">
+            <span class="card-type">科幻奇幻</span>
+            <span class="card-score">8.9</span>
+          </div>
+          <div class="card-body">
+            <h3>轨道之外</h3>
+            <p>空间站维修工程师发现轨道数据被篡改，10 集体量完成一次完整推演。硬设定密度高，前两集需耐心。</p>
+            <div class="card-tags"><span>硬科幻</span><span>空间站</span><span>推演</span></div>
+            <div class="card-foot"><span>全 10 集</span><span class="hot">热度 8.1 万</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-name="纸鹤 动画短片 定格 亲情">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/zhihe-donghua45/400/300" width="400" height="300" loading="lazy" alt="《纸鹤》定格动画短片折纸场景剧照">
+            <span class="card-type">动画短片</span>
+            <span class="card-score">8.8</span>
+          </div>
+          <div class="card-body">
+            <h3>纸鹤</h3>
+            <p>14 分钟定格动画，用折纸动作串联祖孙三代的生活片段，无对白，靠材质与光影推进情绪。适合碎片时间观看。</p>
+            <div class="card-tags"><span>定格</span><span>无对白</span><span>亲情</span></div>
+            <div class="card-foot"><span>时长 14 分钟</span><span class="hot">热度 4.9 万</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-name="夜行城市 创作者专栏 实验影像">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/yexing-chengshi19/400/300" width="400" height="300" loading="lazy" alt="《夜行城市》实验影像专栏霓虹街道截帧">
+            <span class="card-type">创作者专栏</span>
+            <span class="card-score">8.4</span>
+          </div>
+          <div class="card-body">
+            <h3>夜行城市</h3>
+            <p>「短片实验场」本期主题合集，14 部投稿围绕深夜街道、便利店与末班车展开，单部 3—8 分钟，风格差异明显。</p>
+            <div class="card-tags"><span>实验影像</span><span>城市</span><span>合集</span></div>
+            <div class="card-foot"><span>已收录 14 部</span><span class="hot">热度 3.6 万</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-name="旧厂区 经典修复 剧情片 1980s">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/jiuchangqu-fix63/400/300" width="400" height="300" loading="lazy" alt="《旧厂区》1980年代修复版工厂外景剧照">
+            <span class="card-type">经典修复</span>
+            <span class="card-score">8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>旧厂区</h3>
+            <p>1986 年作品的高清修复版，讲纺织厂三户人家的日常纠纷。修复后颗粒感保留，色彩较原版更接近胶片放映。</p>
+            <div class="card-tags"><span>修复版</span><span>年代剧</span><span>市井</span></div>
+            <div class="card-foot"><span>4K 修复</span><span class="hot">热度 5.1 万</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-name="雪线之上 动作 冒险 剧集">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/xuexian-zhishang27/400/300" width="400" height="300" loading="lazy" alt="《雪线之上》动作冒险剧集雪山救援场景">
+            <span class="card-type">动作冒险</span>
+            <span class="card-score">8.2</span>
+          </div>
+          <div class="card-body">
+            <h3>雪线之上</h3>
+            <p>高山救援队题材，8 集围绕一次连续雪崩预警展开。实景拍摄比例高，动作段落偏写实，不依赖特效。</p>
+            <div class="card-tags"><span>救援</span><span>实景</span><span>群像</span></div>
+            <div class="card-foot"><span>更新至第 6 集</span><span class="hot">热度 7.3 万</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-name="潮间带 纪录片 自然 生态">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/chaojiandai-nature52/400/300" width="400" height="300" loading="lazy" alt="《潮间带》自然纪录片礁石海岸生态特写">
+            <span class="card-type">纪录片</span>
+            <span class="card-score">9.0</span>
+          </div>
+          <div class="card-body">
+            <h3>潮间带</h3>
+            <p>四集自然纪录片，记录潮汐带生物的昼夜变化。微距镜头占比大，解说偏科普，适合作为入门级自然影像。</p>
+            <div class="card-tags"><span>自然</span><span>生态</span><span>微距</span></div>
+            <div class="card-foot"><span>全 4 集</span><span class="hot">热度 4.4 万</span></div>
+          </div>
+        </article>
+
+      </div>
+      <div class="no-result" id="noResultCard">没有匹配「<span id="noResultWord"></span>」的条目，试试「悬疑」「纪录片」「修复」等类型词。</div>
+    </section>
+
+    <!-- 板块 3：最新更新 -->
+    <section class="section" id="updates">
+      <div class="sec-head">
+        <div>
+          <h2>最新更新与动态</h2>
+          <p>近七日上线的条目与状态变化</p>
+        </div>
+        <a class="sec-link" href="#rank">查看热度榜 →</a>
+      </div>
+      <div class="update-list">
+        <div class="update-item">
+          <span class="up-time">11-29</span>
+          <div class="up-main"><b>《雾港夜航》第 8 集</b><span>旧船厂账本被翻开，失踪案与走私线并轨</span></div>
+          <span class="up-badge new">新集上线</span>
+        </div>
+        <div class="update-item">
+          <span class="up-time">11-29</span>
+          <div class="up-main"><b>《山海食记》第三季 全 6 集</b><span>渔村饮食专题完结，附导演手记一篇</span></div>
+          <span class="up-badge">完结</span>
+        </div>
+        <div class="update-item">
+          <span class="up-time">11-28</span>
+          <div class="up-main"><b>《旧厂区》4K 修复版</b><span>色彩重校完成，保留原始颗粒，音轨重新降噪</span></div>
+          <span class="up-badge hot">修复上线</span>
+        </div>
+        <div class="update-item">
+          <span class="up-time">11-28</span>
+          <div class="up-main"><b>「短片实验场」城市夜行主题</b><span>本期投稿截止，14 部入选，单部 3—8 分钟</span></div>
+          <span class="up-badge">专栏更新</span>
+        </div>
+        <div class="update-item">
+          <span class="up-time">11-27</span>
+          <div class="up-main"><b>《雪线之上》第 6 集</b><span>连续雪崩预警触发，救援队分三组进山</span></div>
+          <span class="up-badge new">新集上线</span>
+        </div>
+        <div class="update-item">
+          <span class="up-time">11-27</span>
+          <div class="up-main"><b>悬疑犯罪分类排序调整</b><span>新增「线索密度」标签，可按推理强度筛选</span></div>
+          <span class="up-badge">功能调整</span>
+        </div>
+        <div class="update-item">
+          <span class="up-time">11-26</span>
+          <div class="up-main"><b>《纸鹤》定格动画短片</b><span>14 分钟无对白短片上线，提供导演分镜稿</span></div>
+          <span class="up-badge">新片</span>
+        </div>
+        <div class="update-item">
+          <span class="up-time">11-26</span>
+          <div class="up-main"><b>《潮间带》第 3 集</b><span>夜潮段落完成微距补拍，替换原片源</span></div>
+          <span class="up-badge">片源替换</span>
+        </div>
+        <div class="update-item">
+          <span class="up-time">11-25</span>
+          <div class="up-main"><b>《第七封信》双时空剪辑版</b><span>新增按时间线重排的观看顺序选项</span></div>
+          <span class="up-badge">版本新增</span>
+        </div>
+        <div class="update-item">
+          <span class="up-time">11-25</span>
+          <div class="up-main"><b>《轨道之外》第 10 集</b><span>轨道数据篡改动机揭晓，全剧完结</span></div>
+          <span class="up-badge">完结</span>
+        </div>
+        <div class="update-item">
+          <span class="up-time">11-24</span>
+          <div class="up-main"><b>实验影像分类上线</b><span>收录 39 部非叙事类短片，支持按时长筛选</span></div>
+          <span class="up-badge">分类新增</span>
+        </div>
+        <div class="update-item">
+          <span class="up-time">11-24</span>
+          <div class="up-main"><b>《夜行城市》第 2 批投稿</b><span>新增 6 部，含 2 部手持长镜头作品</span></div>
+          <span class="up-badge">专栏更新</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 板块 4：分类入口 -->
+    <section class="section" id="categories">
+      <div class="sec-head">
+        <div>
+          <h2>分类入口</h2>
+          <p>按垂类定位，点击进入对应频道</p>
+        </div>
+      </div>
+      <div class="cat-grid">
+        <a class="cat-card" href="#featured"><b>悬疑犯罪</b><span>连环案、推理、罪案纪实</span><em>216 部</em></a>
+        <a class="cat-card" href="#featured"><b>剧情长片</b><span>生活流、家庭、年代叙事</span><em>428 部</em></a>
+        <a class="cat-card" href="#featured"><b>纪录片</b><span>自然生态、人文、美食</span><em>152 部</em></a>
+        <a class="cat-card" href="#featured"><b>动画短片</b><span>定格、手绘、无对白</span><em>241 部</em></a>
+        <a class="cat-card" href="#featured"><b>科幻奇幻</b><span>硬设定、太空、推演</span><em>184 部</em></a>
+        <a class="cat-card" href="#featured"><b>爱情治愈</b><span>书信、双时空、日常</span><em>196 部</em></a>
+        <a class="cat-card" href="#featured"><b>经典修复</b><span>1980 年代、胶片重校</span><em>64 部</em></a>
+        <a class="cat-card" href="#featured"><b>创作者专栏</b><span>独立作者、系列化投稿</span><em>87 部</em></a>
+      </div>
+    </section>
+
+    <!-- 板块 5：深度解析 -->
+    <section class="section" id="insight">
+      <div class="sec-head">
+        <div>
+          <h2>深度解析：不同类型的内容该怎么看</h2>
+          <p>从叙事结构、时长与观看门槛三个维度展开</p>
+        </div>
+      </div>
+      <article class="article">
+        <h3>剧集与长片：先看结构，再看题材</h3>
+        <p>同样是悬疑犯罪，<b>《雾港夜航》</b>采用 12 集慢热铺陈，前四集只做人物与地理关系，第五集起才进入案件主线；而<b>《轨道之外》</b>用 10 集完成一次封闭推演，第二集就抛出核心矛盾。前者适合愿意跟着线索慢慢走的观众，后者适合希望每集都有推进的观众。判断方法很直接：看简介里是否出现「前几集铺垫」这类提示，以及单集时长是否超过 45 分钟。</p>
+        <p>长片则更依赖单点完成度。像<b>《第七封信》</b>这类双时空结构，关键在于两个时间线的切换是否有明确锚点；如果切换频繁却缺少视觉或声音提示，观感会明显下降。这类信息通常能在条目页的分镜说明或观众评论里找到。</p>
+
+        <h3>纪录片：观察对象比画面更重要</h3>
+        <p>纪录片的价值集中在「记录了什么」而不是「拍得多好看」。<b>《山海食记》</b>第三季把镜头对准渔村的作息与腌制技法，解说词极少，信息通过动作与环境传递；<b>《潮间带》</b>则更偏科普，微距镜头服务于物种说明，解说密度高。两者都属自然或人文方向，但观看预期完全不同。</p>
+        <ul>
+          <li><b>想放松看：</b>选解说少、镜头长的作品，如《山海食记》渔村段落。</li>
+          <li><b>想获取知识：</b>选解说密度高、有物种或工艺说明的作品，如《潮间带》。</li>
+          <li><b>想看人物：</b>优先选择有固定拍摄对象的系列，而非拼盘式合集。</li>
+        </ul>
+
+        <h3>短片与实验影像：用时长换密度</h3>
+        <p>动画短片与实验影像的共同点是时长短、信息密度高。<b>《纸鹤》</b>用 14 分钟完成三代人的情绪串联，没有对白，全靠折纸动作与光影变化；「短片实验场」的城市夜行合集则把单部控制在 3—8 分钟，风格差异极大。观看这类内容时，建议一次只看两三部，避免风格切换带来的疲劳。</p>
+
+        <div class="compare">
+          <div class="compare-col">
+            <h4>叙事型内容</h4>
+            <p>有明确起承转合，适合整段投入。判断依据是简介是否给出具体冲突、单集时长、以及是否有明确的结局或续订状态。</p>
+          </div>
+          <div class="compare-col b">
+            <h4>观察型内容</h4>
+            <p>以记录、展示为主，可分段观看。判断依据是观察对象是否具体、解说密度、以及镜头语言是否服务于信息传递。</p>
+          </div>
+        </div>
+
+        <h3>修复版：注意版本差异</h3>
+        <p>经典修复条目需要额外留意版本说明。<b>《旧厂区》</b>的 4K 修复保留了原始胶片颗粒，色彩较原版更接近放映拷贝，音轨做了降噪但没有重混。如果你在意「原汁原味」，应选择标注「保留颗粒」的版本；如果更看重清晰度，可优先选择重校色彩版本。两类版本在条目页会分别标注，不会混用。</p>
+      </article>
+    </section>
+
+    <!-- 板块 6：体验指南 -->
+    <section class="section" id="guide">
+      <div class="sec-head">
+        <div>
+          <h2>观看路径指南</h2>
+          <p>从第一次打开到形成自己的判断标准</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h4>先定类型，再挑条目</h4>
+          <p>如果只想放松，从爱情治愈或纪录片入手；如果希望有推理参与感，选悬疑犯罪。类型决定了观看时的注意力投入程度。</p>
+        </div>
+        <div class="step">
+          <h4>用简介判断冲突是否具体</h4>
+          <p>好的简介会说明「谁在什么处境下遇到什么问题」。只写氛围与情绪的简介，往往对应节奏偏慢或信息量偏低的作品。</p>
+        </div>
+        <div class="step">
+          <h4>核对时长与集数</h4>
+          <p>单集 45 分钟以上的剧集需要连续时间；短片合集适合碎片时间。先看总时长，再决定是否当天开始。</p>
+        </div>
+        <div class="step">
+          <h4>对比同类条目</h4>
+          <p>同一类型里挑两部对比简介与标签，能快速分辨差异。例如《雾港夜航》偏线索堆叠，《雪线之上》偏实景动作。</p>
+        </div>
+        <div class="step">
+          <h4>参考评论聚焦点</h4>
+          <p>看评论集中在讨论剧情、表演还是画面。集中讨论剧情的条目通常叙事更扎实，讨论画面的则视听表现更突出。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 板块 7：FAQ -->
+    <section class="section" id="faq">
+      <div class="sec-head">
+        <div>
+          <h2>常见问题</h2>
+          <p>关于类型、更新与选择的 6 个具体问题</p>
+        </div>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>悬疑犯罪类剧集一般多久更新一集？</summary>
+          <div class="faq-body">目前多数国产与合拍剧集采用周更，每周 1—2 集；《雾港夜航》为每周五更新一集，共 12 集。部分平台自制剧会一次性放出全集，条目页会标注「全 X 集」或「更新至第 X 集」，以后者为准。</div>
+        </details>
+        <details>
+          <summary>《雾港夜航》和《轨道之外》有什么区别？</summary>
+          <div class="faq-body">两者都属悬疑，但结构不同。《雾港夜航》是慢热铺陈型，前四集主要用于建立人物与地理关系，第五集后才进入主线；《轨道之外》是封闭推演型，第二集即抛出核心矛盾，每集都有明确推进。前者适合愿意跟随线索的观众，后者适合希望每集都有信息增量的观众。</div>
+        </details>
+        <details>
+          <summary>第一次接触纪录片，从哪一部开始看比较好？</summary>
+          <div class="faq-body">建议从《山海食记》第三季的渔村段落开始，单集 30 分钟左右，解说少、画面稳定，观看门槛低。如果对自然题材更感兴趣，可从《潮间带》第一集入手，微距镜头与科普解说的组合更容易建立观看习惯。</div>
+        </details>
+        <details>
+          <summary>修复版和原版画质差别大吗？</summary>
+          <div class="faq-body">差别主要在色彩与颗粒处理。以《旧厂区》为例，4K 修复保留了原始胶片颗粒，色彩更接近放映拷贝，音轨做了降噪但未重混。原版画质较低但颗粒更粗，部分观众反而偏好这种质感。两类版本在条目页会分别标注，可按偏好选择。</div>
+        </details>
+        <details>
+          <summary>动画短片和实验影像有什么区别？</summary>
+          <div class="faq-body">动画短片以动画技法为核心，如《纸鹤》的定格拍摄，重点在材质与动作；实验影像更强调形式探索，叙事可以极弱甚至没有，如「短片实验场」的城市夜行合集。前者通常有完整情绪弧线，后者更接近视觉观察。</div>
+        </details>
+        <details>
+          <summary>同类条目的评判标准通常看哪几项？</summary>
+          <div class="faq-body">主要看三项：叙事完成度（是否给出具体冲突与结局）、信息密度（单集是否有推进）、制作稳定度（画面与音轨是否统一）。评分只是参考，评论中集中讨论的方面往往更能反映实际观看体验，例如讨论剧情的条目通常叙事更扎实。</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 板块 8：用户评论 -->
+    <section class="section" id="comments">
+      <div class="sec-head">
+        <div>
+          <h2>观众评论</h2>
+          <p>围绕具体条目与类型的 15 条留言</p>
+        </div>
+      </div>
+      <div class="comment-grid">
+        <div class="comment">
+          <div class="c-head"><span class="c-avatar" style="background:#ff8a5c">林</span><span class="c-name">林间有雾</span><span class="c-time">11-29</span></div>
+          <p><span class="c-ref">《雾港夜航》</span>第 8 集把账本和走私线接上了，前面几集的铺垫总算有了回音。慢是慢，但线索确实没有废笔。</p>
+        </div>
+        <div class="comment">
+          <div class="c-head"><span class="c-avatar" style="background:#4fd1c5">周</span><span class="c-name">周末看片</span><span class="c-time">11-29</span></div>
+          <p><span class="c-ref">《山海食记》</span>第三季比前两季克制，解说几乎没有了，靠动作和环境推进，反而更适合吃饭时候放着。</p>
+        </div>
+        <div class="comment">
+          <div class="c-head"><span class="c-avatar" style="background:#7aa2ff">陈</span><span class="c-name">陈年胶片</span><span class="c-time">11-28</span></div>
+          <p><span class="c-ref">《旧厂区》</span>修复版颗粒保留得不错，没有那种过度磨皮的感觉。音轨降噪之后对白清楚很多。</p>
+        </div>
+        <div class="comment">
+          <div class="c-head"><span class="c-avatar" style="background:#ffc857">苏</span><span class="c-name">苏打水加冰</span><span class="c-time">11-28</span></div>
+          <p><span class="c-ref">《轨道之外》</span>硬设定密度确实高，第二集那段轨道计算我暂停看了两遍才跟上。喜欢推演的应该会满意。</p>
+        </div>
+        <div class="comment">
+          <div class="c-head"><span class="c-avatar" style="background:#ff5a7a">阿</span><span class="c-name">阿棠不吃辣</span><span class="c-time">11-28</span></div>
+          <p><span class="c-ref">《第七封信》</span>双时空切换偶尔会有点乱，但整体情绪是稳的。第七封信那场戏拍得很克制。</p>
+        </div>
+        <div class="comment">
+          <div class="c-head"><span class="c-avatar" style="background:#9f8bff">夜</span><span class="c-name">夜班编辑</span><span class="c-time">11-27</span></div>
+          <p><span class="c-ref">《纸鹤》</span>14 分钟没有一句台词，折纸的动作把三代人的关系讲清楚了，这种短片适合一次看完不打断。</p>
+        </div>
+        <div class="comment">
+          <div class="c-head"><span class="c-avatar" style="background:#4fd1c5">沉</span><span class="c-name">沉船打捞员</span><span class="c-time">11-27</span></div>
+          <p><span class="c-ref">《雪线之上》</span>实景比例高这点很加分，雪崩预警那段调度不乱。就是群像人物有点多，前两集需要记名字。</p>
+        </div>
+        <div class="comment">
+          <div class="c-head"><span class="c-avatar" style="background:#ff8a5c">半</span><span class="c-name">半糖去冰</span><span class="c-time">11-27</span></div>
+          <p><span class="c-ref">《潮间带》</span>微距镜头拍得很好，但解说确实偏多，当科普看没有问题，想放空的话可能会觉得信息太密。</p>
+        </div>
+        <div class="comment">
+          <div class="c-head"><span class="c-avatar" style="background:#7aa2ff">旧</span><span class="c-name">旧书页</span><span class="c-time">11-26</span></div>
+          <p><span class="c-ref">「短片实验场」</span>城市夜行这批里有两部手持长镜头挺有意思，剩下几部风格偏保守，整体质量还算平均。</p>
+        </div>
+        <div class="comment">
+          <div class="c-head"><span class="c-avatar" style="background:#ffc857">电</span><span class="c-name">电梯里看片</span><span class="c-time">11-26</span></div>
+          <p><span class="c-ref">悬疑犯罪分类</span>新增的「线索密度」标签挺实用，至少能提前判断要不要拿笔记录人名。</p>
+        </div>
+        <div class="comment">
+          <div class="c-head"><span class="c-avatar" style="background:#ff5a7a">海</span><span class="c-name">海边散步者</span><span class="c-time">11-25</span></div>
+          <p><span class="c-ref">《山海食记》</span>腌制的段落拍得细，但第三季整体偏慢，如果追求节奏可能会觉得平。</p>
+        </div>
+        <div class="comment">
+          <div class="c-head"><span class="c-avatar" style="background:#4fd1c5">小</span><span class="c-name">小满爱看剧</span><span class="c-time">11-25</span></div>
+          <p><span class="c-ref">《雾港夜航》</span>第 6 集的雨夜对峙是全剧目前最好的一场，灯光和台词都收着来，没有用力过猛。</p>
+        </div>
+        <div class="comment">
+          <div class="c-head"><span class="c-avatar" style="background:#9f8bff">木</span><span class="c-name">木工老张</span><span class="c-time">11-24</span></div>
+          <p><span class="c-ref">《旧厂区》</span>纺织厂的机器声保留下来了，这点很关键，有些修复版会把环境音压掉，反而失真。</p>
+        </div>
+        <div class="comment">
+          <div class="c-head"><span class="c-avatar" style="background:#ff8a5c">星</span><span class="c-name">星野慢跑</span><span class="c-time">11-24</span></div>
+          <p><span class="c-ref">实验影像分类</span>按时长筛选这个功能省事，8 分钟以内的短片通勤路上正好能看完一部。</p>
+        </div>
+        <div class="comment">
+          <div class="c-head"><span class="c-avatar" style="background:#7aa2ff">听</span><span class="c-name">听风的人</span><span class="c-time">11-23</span></div>
+          <p><span class="c-ref">《第七封信》</span>按时间线重排的观看顺序试了一下，两种顺序感受差别挺大，建议第一遍还是按原剪辑看。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 板块 9：相关资讯 -->
+    <section class="section" id="news">
+      <div class="sec-head">
+        <div>
+          <h2>相关资讯</h2>
+          <p>近两周的条目上线与分类变化</p>
+        </div>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <img src="https://picsum.photos/seed/zixun-wugang-news01/600/400" width="600" height="400" loading="lazy" alt="《雾港夜航》第 8 集上线相关资讯配图">
+          <div class="news-body">
+            <h4>《雾港夜航》第 8 集上线，旧船厂账本成为关键线索</h4>
+            <time datetime="2026-11-29">2026-11-29</time>
+            <p>本集将失踪案与走私网络并轨，后续四集将集中处理账本牵出的三户人家。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://picsum.photos/seed/zixun-shanhai-news02/600/400" width="600" height="400" loading="lazy" alt="《山海食记》第三季完结资讯配图">
+          <div class="news-body">
+            <h4>《山海食记》第三季完结，渔村饮食专题收官</h4>
+            <time datetime="2026-11-29">2026-11-29</time>
+            <p>六集全部上线，导演手记同步发布，主要记录腌制技法的拍摄过程。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://picsum.photos/seed/zixun-jiuchang-news03/600/400" width="600" height="400" loading="lazy" alt="《旧厂区》4K 修复版上线资讯配图">
+          <div class="news-body">
+            <h4>《旧厂区》4K 修复版上线，保留原始胶片颗粒</h4>
+            <time datetime="2026-11-28">2026-11-28</time>
+            <p>色彩重校完成，音轨降噪但未重混，条目页提供原版与修复版对照说明。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://picsum.photos/seed/zixun-duanpian-news04/600/400" width="600" height="400" loading="lazy" alt="短片实验场城市夜行主题入选作品资讯配图">
+          <div class="news-body">
+            <h4>「短片实验场」城市夜行主题入选 14 部</h4>
+            <time datetime="2026-11-28">2026-11-28</time>
+            <p>单部时长 3—8 分钟，含 2 部手持长镜头作品，下期主题为「清晨六点」。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://picsum.photos/seed/zixun-fenlei-news05/600/400" width="600" height="400" loading="lazy" alt="悬疑犯罪分类新增线索密度标签资讯配图">
+          <div class="news-body">
+            <h4>悬疑犯罪分类新增「线索密度」标签</h4>
+            <time datetime="2026-11-27">2026-11-27</time>
+            <p>可按推理强度筛选，标签分为低、中、高三档，已覆盖该分类全部条目。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://picsum.photos/seed/zixun-shiyan-news06/600/400" width="600" height="400" loading="lazy" alt="实验影像分类上线资讯配图">
+          <div class="news-body">
+            <h4>实验影像分类上线，收录 39 部非叙事短片</h4>
+            <time datetime="2026-11-24">2026-11-24</time>
+            <p>支持按时长与拍摄手法筛选，首批收录以城市观察与抽象影像为主。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 板块 10：相关推荐 -->
+    <section class="section" id="related">
+      <div class="sec-head">
+        <div>
+          <h2>相关推荐方向</h2>
+          <p>延伸方向与具体条目索引</p>
+        </div>
+      </div>
+      <div class="tag-index">
+        <a href="#featured"><b>慢热悬疑剧集</b> · 线索堆叠型</a>
+        <a href="#featured"><b>硬科幻推演</b> · 封闭空间叙事</a>
+        <a href="#featured"><b>渔村饮食纪录片</b> · 少解说</a>
+        <a href="#featured"><b>定格动画短片</b> · 无对白</a>
+        <a href="#featured"><b>1980 年代修复片</b> · 胶片颗粒</a>
+        <a href="#featured"><b>城市夜行实验影像</b> · 3—8 分钟</a>
+        <a href="#featured"><b>高山救援题材</b> · 实景动作</a>
+        <a href="#featured"><b>双时空书信叙事</b> · 生活流</a>
+        <a href="#categories"><b>潮间带生态</b> · 微距科普</a>
+        <a href="#categories"><b>创作者投稿合集</b> · 主题制</a>
+      </div>
+    </section>
+
+    <!-- 板块 11：热度榜 -->
+    <section class="section" id="rank">
+      <div class="sec-head">
+        <div>
+          <h2>本周热度榜</h2>
+          <p>按近七日播放与收藏综合排序</p>
+        </div>
+        <a class="sec-link" href="#updates">查看更新动态 →</a>
+      </div>
+      <div class="rank-board">
+        <div class="rank-row">
+          <span class="rank-no">01</span>
+          <span class="rank-title">雾港夜航<small>悬疑犯罪 · 更新至第 8 集</small></span>
+          <span class="rank-bar"><i style="width:96%"></i></span>
+          <span class="rank-val">9.4 万</span>
+        </div>
+        <div class="rank-row">
+          <span class="rank-no">02</span>
+          <span class="rank-title">轨道之外<small>硬科幻 · 全 10 集</small></span>
+          <span class="rank-bar"><i style="width:88%"></i></span>
+          <span class="rank-val">8.1 万</span>
+        </div>
+        <div class="rank-row">
+          <span class="rank-no">03</span>
+          <span class="rank-title">山海食记 第三季<small>纪录片 · 全 6 集</small></span>
+          <span class="rank-bar"><i style="width:84%"></i></span>
+          <span class="rank-val">7.8 万</span>
+        </div>
+        <div class="rank-row">
+          <span class="rank-no">04</span>
+          <span class="rank-title">雪线之上<small>动作冒险 · 更新至第 6 集</small></span>
+          <span class="rank-bar"><i style="width:79%"></i></span>
+          <span class="rank-val">7.3 万</span>
+        </div>
+        <div class="rank-row">
+          <span class="rank-no">05</span>
+          <span class="rank-title">第七封信<small>爱情治愈 · 1080P 正片</small></span>
+          <span class="rank-bar"><i style="width:67%"></i></span>
+          <span class="rank-val">6.2 万</span>
+        </div>
+        <div class="rank-row">
+          <span class="rank-no">06</span>
+          <span class="rank-title">旧厂区<small>经典修复 · 4K</small></span>
+          <span class="rank-bar"><i style="width:55%"></i></span>
+          <span class="rank-val">5.1 万</span>
+        </div>
+        <div class="rank-row">
+          <span class="rank-no">07</span>
+          <span class="rank-title">纸鹤<small>动画短片 · 14 分钟</small></span>
+          <span class="rank-bar"><i style="width:53%"></i></span>
+          <span class="rank-val">4.9 万</span>
+        </div>
+        <div class="rank-row">
+          <span class="rank-no">08</span>
+          <span class="rank-title">潮间带<small>自然纪录片 · 全 4 集</small></span>
+          <span class="rank-bar"><i style="width:47%"></i></span>
+          <span class="rank-val">4.4 万</span>
+        </div>
+        <div class="rank-row">
+          <span class="rank-no">09</span>
+          <span class="rank-title">夜行城市<small>创作者专栏 · 14 部</small></span>
+          <span class="rank-bar"><i style="width:39%"></i></span>
+          <span class="rank-val">3.6 万</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- ===== 页尾 ===== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="#top" aria-label="返回顶部">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <rect x="2.5" y="4.5" width="19" height="15" rx="3.2" stroke="#fff" stroke-width="1.8"/>
+            <path d="M10 9.4l5.2 2.9-5.2 2.9V9.4z" fill="#fff"/>
+            <circle cx="6.4" cy="8.2" r="1.05" fill="#fff" opacity=".85"/>
+          </svg>
+        </span>
+        <span class="brand-name">插入娇嫩视频在线观看<small>VIEW · 高清影视内容导航</small></span>
+      </a>
+      <p>以高清在线播放为入口，整理剧情片、纪录片、动画短片与创作者专栏的条目信息，帮助观众按类型、时长与更新节奏选择内容。</p>
+    </div>
+    <div class="footer-col">
+      <h4>内容频道</h4>
+      <a href="#featured">悬疑犯罪</a>
+      <a href="#featured">剧情长片</a>
+      <a href="#featured">纪录片</a>
+      <a href="#featured">动画短片</a>
+      <a href="#featured">创作者专栏</a>
+    </div>
+    <div class="footer-col">
+      <h4>使用入口</h4>
+      <a href="#updates">最新更新</a>
+      <a href="#categories">分类入口</a>
+      <a href="#rank">热度榜</a>
+      <a href="#guide">观看路径</a>
+      <a href="#faq">常见问题</a>
+    </div>
+    <div class="footer-col">
+      <h4>条目索引</h4>
+      <a href="#featured">雾港夜航</a>
+      <a href="#featured">山海食记 第三季</a>
+      <a href="#featured">轨道之外</a>
+      <a href="#featured">旧厂区 修复版</a>
+      <a href="#related">相关推荐方向</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>页面内容为影视条目信息整理，片名、评分、热度与评论为示例数据，实际播放能力以站内条目页为准。</span>
+    <span>© 2026 插入娇嫩视频在线观看 · 内容导航</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 站内搜索：筛选精选卡片 */
+  var input = document.getElementById('siteSearch');
+  var grid = document.getElementById('cardGrid');
+  var noResult = document.getElementById('noResultCard');
+  var noWord = document.getElementById('noResultWord');
+  if(input && grid){
+    var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+    input.addEventListener('input', function(){
+      var q = this.value.trim().toLowerCase();
+      var shown = 0;
+      cards.forEach(function(card){
+        var key = (card.getAttribute('data-name') || '') + ' ' +
+                  card.textContent.toLowerCase();
+        var hit = !q || key.indexOf(q) !== -1;
+        card.style.display = hit ? '' : 'none';
+        if(hit) shown++;
+      });
+      if(noResult){
+        if(shown === 0 && q){
+          noResult.classList.add('show');
+          if(noWord) noWord.textContent = input.value.trim();
+        }else{
+          noResult.classList.remove('show');
+        }
+      }
+    });
+  }
+
+  /* 导航高亮：滚动时同步当前板块 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-140px 0px -60% 0px', threshold: 0 });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 登录按钮：轻量提示，不虚构跳转 */
+  var loginBtn = document.getElementById('loginBtn');
+  if(loginBtn){
+    loginBtn.addEventListener('click', function(){
+      this.textContent = '暂未开放';
+      this.disabled = true;
+      var self = this;
+      setTimeout(function(){
+        self.textContent = '登录';
+        self.disabled = false;
+      }, 1800);
+    });
+  }
+})();
+</script>
+</body>
+  </html>
